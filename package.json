@@ -1,0 +1,30 @@
+{
+  "name": "nm-globe",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "map": "node scripts/simplify-map.mjs",
+    "wp": "node scripts/build-wp.mjs",
+    "site": "node scripts/build-site.mjs"
+  },
+  "dependencies": {
+    "three": "^0.187.0",
+    "topojson-client": "^3.1.0",
+    "vue": "^3.5.46",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/devtools": "^0.8.3",
+    "@vitejs/devtools-rolldown": "^0.8.3",
+    "@vitejs/devtools-vite": "^0.8.3",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "tailwindcss": "^4.3.5",
+    "topojson-simplify": "^3.0.3",
+    "vite": "^8.4.0"
+  }
+}
